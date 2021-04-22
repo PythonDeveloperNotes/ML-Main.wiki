@@ -1,1 +1,2 @@
 1. [Chronic Kidney Disease Prediction Using Python & Machine Learning](https://youtu.be/uxMvHSUOZzc)
+1. [Predict Employee Attrition Using Machine Learning & Python](https://youtu.be/CpCs--DpJh0)
